@@ -1,46 +1,26 @@
-<div align="center">
+### Hi, I'm Codesavan
 
+I'm Oseji Marvellous, a full stack engineer. I design and build web apps, mobile apps and Mac software, from first sketch to launch.
 
-  <h3 align="center">Code Savan's Portfolio</h3>
+**Open to full-time remote roles, contracts and collaborations.** Reach me at [iamcodesavan@gmail.com](mailto:iamcodesavan@gmail.com) or on [codesavan.com](https://www.codesavan.com).
 
+#### What I'm building
 
-</div>
+- **[Veylit](https://github.com/code-savan/veylit)**: a free, open-source Dynamic Island for the Mac, written in Swift. Music, focus, files, your day, and sending files to Windows PCs. `brew install --cask code-savan/tap/veylit`
+- **[Morrnaire](https://www.morrnaire.com.ng)**: the web studio I founded. Sites and apps for businesses.
 
-## 📋 <a name="table">Table of Contents</a>
+#### Things I've built
 
-1. 🤖 [Introduction](#introduction)
-2. ⚙️ [Tech Stack](#tech-stack)
-3. 🔋 [Features](#features)
+| Project | What it is | Built with |
+|---|---|---|
+| AjoPay (in development) | Group savings app | React Native, Expo, Express, Stripe, Supabase |
+| [SwiftVult](https://www.swiftvult.com) | Wallet for OTPs, virtual numbers and cards | Next.js, Clerk, Supabase, Stripe |
+| [Redline](https://redline-rosy.vercel.app) | Real-time 3D car configurator | Three.js, React Three Fiber |
+| [Cold Caller CRM](https://github.com/code-savan/coldcaller-crm) | In-browser calling and lead tracking | Next.js, Twilio Voice, PocketBase |
+| [Open WA](https://github.com/code-savan/open-wa) | Self-hosted WhatsApp automation API | Express, Docker |
 
+#### Tools I reach for
 
+TypeScript, React, Next.js, Node.js, Postgres, Supabase, React Native, Swift and SwiftUI, Tailwind, Three.js, Stripe, Paystack, and the OpenAI, Gemini and Groq APIs.
 
-
-## <a name="introduction">🤖 Introduction</a>
-
-Built with Next.js for handling the user interface, Three.js for rendering 3D elements, Framer motion for beautiful animations, and styled with TailwindCSS, this portfolio demonstrates the developer's skills in a unique manner that creates a lasting impact.
-
-
-## <a name="tech-stack">⚙️ Tech Stack</a>
-
-- Next.js
-- Three.js
-- Framer Motion
-- Tailwind CSS
-
-## <a name="features">🔋 Features</a>
-
-👉 **Hero**: Captivating introduction featuring a spotlight effect and dynamic background.
-
-👉 **Bento Grid**: Modern layout presenting personal information using cutting-edge CSS design techniques.
-
-👉 **3D Elements**:  Interactive 3D design elements, such as a GitHub-style globe and card hover effects, adding depth and engagement.
-
-👉 **Testimonials**: Dynamic testimonials area with scrolling or animated content for enhanced engagement.
-
-👉 **Work Experience**: Prominent display of professional background for emphasis and credibility.
-
-👉 **Canvas Effect**: Innovative use of HTML5 canvas to create visually striking effects in the "approaches" section.
-
-👉 **Responsiveness**: Seamless adaptability across all devices, ensuring optimal viewing experience for every user.
-
-and many more, including code architecture and reusability 
+[Website](https://www.codesavan.com) · [LinkedIn](https://www.linkedin.com/in/codesavan007) · [X](https://x.com/SavanCode51522)
